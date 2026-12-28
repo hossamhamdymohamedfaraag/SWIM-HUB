@@ -343,8 +343,8 @@ function selectTeam(k,id){syncTeam();team=k;const a=TEAM_DATA[k].find(x=>x.id===
 
 let teamForm=null,resultForm=null,swimmerForm=null,tab="home",mo=false,view=null,trk="sw",opS=new Set(),lk="",qo=false,q={name:"",birth:""},ifo=false,vs=null,nsf=null,sf="cur",tm=null,op=new Set([0]),pend=null,mn=null,tmo=null,sel=new Set(),selW=new Set();
 const $=s=>document.querySelector(s),esc=t=>String(t==null?"":t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const SUPABASE_URL="https://pdllctcbioonpritantc.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY="sb_publishable_9VGHOYrnDodtKUwHzovSmg_Sv_458GJ";
+const SUPABASE_URL="https://hjohqolexapikimasvrt.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY="sb_publishable_0PNnCNCjmj8rzHpbkv4FaA_oWd46koF";
 let sb=null,sbUser=null,cloudReady=false,cloudTimer=null,cloudBusy=false,cloudDirty=false,cloudPaused=false,handledCloudUser="";
 function cloudStatus(label){const b=$("#cloudBtn");if(b)b.textContent=label}
 function localBackup(){try{const raw=localStorage.getItem("swim2");if(raw){const key="swim2_backup_before_cloud_"+Date.now();localStorage.setItem(key,raw);return key}}catch(e){}return null}
