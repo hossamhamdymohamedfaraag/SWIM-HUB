@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "SWIM HUB",
+  "short_name": "SWIM HUB",
+  "description": "Swimming Training Management App",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071B33",
+  "theme_color": "#071B33",
+  "icons": []
+}
