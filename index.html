@@ -808,5 +808,13 @@ ensureTeams();migrateAll();migrateLegacyFavorites();save();render();
 initCloud();
 
 </script>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .catch(error => console.error("Service Worker Error:", error));
+  });
+}
+ </script>
 </body>
 </html>
